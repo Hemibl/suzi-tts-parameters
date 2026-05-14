@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>פרמטרי TTS - Suzi (Inspris)</title>
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --card: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --accent: #0f766e;
+    --row-alt: #fafafa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Calibri, 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 40px 20px;
+    line-height: 1.7;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  header {
+    margin-bottom: 32px;
+  }
+  h1 {
+    font-size: 32px;
+    margin: 0 0 8px 0;
+    font-weight: 700;
+  }
+  .subtitle {
+    color: var(--muted);
+    font-size: 16px;
+  }
+  .status-bar {
+    display: inline-block;
+    background: #dcfce7;
+    color: #166534;
+    padding: 6px 14px;
+    border-radius: 16px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 12px;
+  }
+  .card {
+    background: var(--card);
+    border-radius: 12px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    border: 1px solid var(--border);
+  }
+  h2 {
+    font-size: 22px;
+    margin: 0 0 20px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--accent);
+    display: inline-block;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+  }
+  th, td {
+    padding: 14px 16px;
+    text-align: right;
+    border-bottom: 1px solid var(--border);
+  }
+  th {
+    background: #f3f4f6;
+    font-weight: 700;
+    width: 35%;
+    color: #374151;
+  }
+  td {
+    font-family: 'SF Mono', Menlo, Consolas, monospace;
+    font-size: 14px;
+  }
+  td.he {
+    font-family: Calibri, 'Segoe UI', sans-serif;
+    font-size: 15px;
+  }
+  tr:nth-child(even) td,
+  tr:nth-child(even) th {
+    background: var(--row-alt);
+  }
+  tr:nth-child(even) th {
+    background: #ececec;
+  }
+  .code-block {
+    background: #1e1e1e;
+    color: #d4d4d4;
+    padding: 16px 20px;
+    border-radius: 8px;
+    font-family: 'SF Mono', Menlo, Consolas, monospace;
+    font-size: 14px;
+    direction: ltr;
+    text-align: left;
+    overflow-x: auto;
+    margin-top: 12px;
+  }
+  .code-block .key { color: #9cdcfe; }
+  .code-block .str { color: #ce9178; }
+  .note {
+    background: #fef3c7;
+    border-right: 4px solid #f59e0b;
+    padding: 14px 18px;
+    border-radius: 6px;
+    margin-top: 16px;
+    font-size: 14px;
+  }
+  .link-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+  }
+  .link-row a {
+    background: #f3f4f6;
+    color: var(--text);
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    border: 1px solid var(--border);
+    transition: all 0.15s;
+  }
+  .link-row a:hover {
+    background: var(--accent);
+    color: white;
+    border-color: var(--accent);
+  }
+  .signature {
+    margin-top: 60px;
+    padding-top: 24px;
+    border-top: 1px solid #e5e7eb;
+    text-align: center;
+    color: #6b7280;
+    font-size: 14px;
+  }
+  .signature a {
+    color: inherit;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>פרמטרי TTS - Suzi (Inspris)</h1>
+    <div class="subtitle">הגדרות מערכת קריינות פעילות בפרודקשיין</div>
+    <div class="status-bar">פעיל בפרודקשיין מאי 2026</div>
+  </header>
+
+  <div class="card">
+    <h2>פרמטרי הקול</h2>
+    <table>
+      <tr>
+        <th>ספק</th>
+        <td class="he">Google Cloud Text-to-Speech</td>
+      </tr>
+      <tr>
+        <th>שם הקול</th>
+        <td>he-IL-Wavenet-C</td>
+      </tr>
+      <tr>
+        <th>מין</th>
+        <td class="he">נקבה</td>
+      </tr>
+      <tr>
+        <th>שפה</th>
+        <td>he-IL (Hebrew - Israel)</td>
+      </tr>
+      <tr>
+        <th>מודל</th>
+        <td class="he">WaveNet (לא Standard, לא Chirp3-HD)</td>
+      </tr>
+      <tr>
+        <th>API Endpoint</th>
+        <td>https://texttospeech.googleapis.com/v1/text:synthesize</td>
+      </tr>
+      <tr>
+        <th>Google Cloud Project</th>
+        <td>gen-lang-client-0493742478</td>
+      </tr>
+      <tr>
+        <th class="he">שם פרויקט בקונסול</th>
+        <td class="he">Gemini Project test</td>
+      </tr>
+      <tr>
+        <th>API Key</th>
+        <td class="he">שמור בקונסול תחת "Cloud TTS Key"</td>
+      </tr>
+      <tr>
+        <th class="he">סטטוס</th>
+        <td class="he">מחובר ופעיל בפרודקשיין</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>קטע הקוד שמפעיל את ה-TTS (Kotlin)</h2>
+    <p class="he" style="margin: 0 0 12px 0;">בניית גוף הבקשה ל-Google Cloud TTS API. הקריאה נשלחת כ-POST ל-endpoint שצוין למעלה עם API key כ-query param.</p>
+    <div class="code-block">
+<span class="key">val</span> voice = JSONObject().apply {
+    put(<span class="str">"languageCode"</span>, <span class="str">"he-IL"</span>)
+    put(<span class="str">"name"</span>, <span class="str">"he-IL-Wavenet-C"</span>)
+    put(<span class="str">"ssmlGender"</span>, <span class="str">"FEMALE"</span>)
+}
+
+<span class="key">val</span> audioConfig = JSONObject().apply {
+    put(<span class="str">"audioEncoding"</span>, <span class="str">"MP3"</span>)
+}
+
+<span class="key">val</span> body = JSONObject().apply {
+    put(<span class="str">"input"</span>, JSONObject().put(<span class="str">"text"</span>, text))
+    put(<span class="str">"voice"</span>, voice)
+    put(<span class="str">"audioConfig"</span>, audioConfig)
+}
+
+<span class="key">val</span> request = Request.Builder()
+    .url(<span class="str">"$TTS_URL?key=$API_KEY"</span>)
+    .post(body.toString().toRequestBody(<span class="str">"application/json"</span>.toMediaType()))
+    .build()
+    </div>
+    <p class="he" style="margin-top: 18px; margin-bottom: 8px; font-weight: 600;">או בפורמט JSON גולמי (אם נוח יותר לבדיקה ב-curl/Postman):</p>
+    <div class="code-block">
+{
+  <span class="key">"input"</span>: { <span class="key">"text"</span>: <span class="str">"&lt;הטקסט להקראה&gt;"</span> },
+  <span class="key">"voice"</span>: {
+    <span class="key">"languageCode"</span>: <span class="str">"he-IL"</span>,
+    <span class="key">"name"</span>: <span class="str">"he-IL-Wavenet-C"</span>,
+    <span class="key">"ssmlGender"</span>: <span class="str">"FEMALE"</span>
+  },
+  <span class="key">"audioConfig"</span>: {
+    <span class="key">"audioEncoding"</span>: <span class="str">"MP3"</span>
+  }
+}
+    </div>
+    <div class="note">
+      <strong>הבעיה שהייתה לפני התיקון:</strong> לא הוגדר ה-field <code>name</code> באובייקט voice - רק <code>languageCode</code> ו-<code>ssmlGender</code>. במקרה כזה Google ברירת-מחדל בוחר את הקול ה-Standard (לא WaveNet) באיכות נמוכה. הוספת <code>put("name", "he-IL-Wavenet-C")</code> פתרה את בעיות ההגייה שניסן דיווח עליהן.
+    </div>
+  </div>
+
+  <div class="signature">
+    נוצר על ידי <a href="https://www.linkedin.com/in/hemi-ben-lavi/" target="_blank">חמי בן לביא</a>
+  </div>
+
+</div>
+</body>
+</html>
